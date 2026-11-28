@@ -495,7 +495,8 @@ const V = {
   home(){
     const recent=state.res.slice(0,CONFIG.RECENT);
     const quick=[['class8','nav_class8'],['class9','nav_class9'],['class10','nav_class10'],['all','nav_all'],['qbank','nav_qbank'],['mcq','nav_mcq'],['routine','nav_routine'],['exam','nav_exam'],['extra','nav_extra'],['ask','nav_ask'],['submit','nav_submit'],['aicheck','nav_aicheck'],['contact','nav_contact']];
-    const cls=n=>`<div class="cls"><h3>${t('cls')} ${num(n)}</h3><div class="subs">${ALL_SUBJECTS.map(s=>`<button class="sc sb-${subSlug(s)}" data-go="class${n}" data-sub="${s}"><small>${t('cls')} ${num(n)}</small>${s}</button>`).join('')}</div></div>`;
+    const cls=n=>`<div class="cls"><h3>${t('cls')} ${num(n)}</h3><div class="subs rail" data-rail="subs">${ALL_SUBJECTS.map(s=>`<button class="sc sb-${subSlug(s)}" data-go="class${n}" data-sub="${s}"><small>${t('cls')} ${num(n)}</small>${s}</button>`).join('')}</div></div>`;
+    const sctl=`<div class="sctl"><button type="button" class="snav prev" data-s-prev aria-label="Previous">‹</button><span class="sdots" data-s-dots></span><button type="button" class="snav next" data-s-next aria-label="Next">›</button></div>`;
     const pop=`<div class="pop"><span>${t('popular')}</span>${POP.map(q=>`<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>`;
     /* BEYOND Notice — like AAPathshala's "Pathshala Barta": the newest
        resources, so students see what's new at a glance. */
@@ -506,7 +507,7 @@ const V = {
     const courseCard=n=>{
       const count=state.res.filter(r=>r.cls===String(n)).length;
       const subs=[...new Set(state.res.filter(r=>r.cls===String(n)).map(r=>r.grp))].filter(Boolean);
-      return `<article class="course"><span class="course-n">${num(n)}</span><h3>${t('cls')} ${num(n)}</h3>
+      return `<article class="course" data-href="#class${n}"><span class="course-n">${num(n)}</span><h3>${t('cls')} ${num(n)}</h3>
       <p>${state.status==='ok'?rc(count):'…'}${subs.length?' · '+subs.join(', '):''}</p>
       <a class="btn" href="#class${n}">${t('cls')} ${num(n)} →</a></article>`;
     };
@@ -517,11 +518,11 @@ const V = {
     <section class="notice" id="notice"><div class="wrap"><h2>📢 ${t('notice_h')}</h2>${noticeHtml}</div></section>
     <section class="wrap" id="courses"><div class="quick">${quick.map(([h,k])=>`<a class="qa" href="#${h}">${t(k)}</a>`).join('')}</div>
     <h2>${t('courses_h')}</h2><p class="sub">${t('courses_sub')}</p>
-    <div class="course-grid">${courseCard(8)}${courseCard(9)}${courseCard(10)}
-    <article class="course mcq-card"><span class="course-n">?</span><h3>${t('nav_mcq')}</h3>
-    <p>${t('mcq_sub')}</p><a class="btn" href="#mcq">${t('mcq_start')}</a></article></div>
+    <div class="slider-wrap" data-slider="courses"><div class="course-grid rail" data-track>${courseCard(8)}${courseCard(9)}${courseCard(10)}
+    <article class="course mcq-card" data-href="#mcq"><span class="course-n">?</span><h3>${t('nav_mcq')}</h3>
+    <p>${t('mcq_sub')}</p><a class="btn" href="#mcq">${t('mcq_start')}</a></article></div>${sctl}</div>
     <h2>${t('subjects')}</h2>${cls(8)}${cls(9)}${cls(10)}
-    <div class="sec"><h2>${t('recent')}</h2></div>${body(recent.length?`<div class="grid">${recent.map(card).join('')}</div>`:empty(t('no_res_t'),t('no_res_m')),CONFIG.RECENT)}<p class="more"><a href="#all">${t('view_all')}</a></p></section>`;
+    <div class="sec"><h2>${t('recent')}</h2></div>${body(recent.length?`<div class="slider-wrap" data-slider="recent"><div class="grid rail" data-track>${recent.map(card).join('')}</div>${sctl}</div>`:empty(t('no_res_t'),t('no_res_m')),CONFIG.RECENT)}<p class="more"><a href="#all">${t('view_all')}</a></p></section>`;
   },
   classView(n){
     const v='class'+n, f=state.f[v]||(state.f[v]={});
@@ -530,7 +531,7 @@ const V = {
        suggestions — Category "Exam Resources" — never appeared under Bangla.) */
     const all=state.res.filter(r=>r.cls===String(n));
     const items=all.filter(r=>!f.subject||r.grp===f.subject);
-    const chips=`<div class="chips">${['',...ALL_SUBJECTS].map(s=>`<button class="chip sb-${subSlug(s)}${(f.subject||'')===s?' on':''}" data-chip="${v}" data-sub="${s}">${s||t('all_subjects')}</button>`).join('')}</div>`;
+    const chips=`<div class="chips rail" data-rail="chips">${['',...ALL_SUBJECTS].map(s=>`<button class="chip sb-${subSlug(s)}${(f.subject||'')===s?' on':''}" data-chip="${v}" data-sub="${s}">${s||t('all_subjects')}</button>`).join('')}</div>`;
     return listView(v,items,['chapter','type'],t('cls')+' '+num(n),t('class_sub'),chips);
   },
   qbank(){ return listView('qbank',state.res.filter(r=>kind(r)==='qbank'),['cls','subject','chapter','type'],t('qbank_h'),t('qbank_sub')); },
@@ -542,7 +543,7 @@ const V = {
     const f=state.f.wall||(state.f.wall={});
     const items=state.wall.filter(w=>!f.cat||w.cat===f.cat);
     const sorted=[...items.filter(w=>w.feat),...items.filter(w=>!w.feat)];
-    const chips=`<div class="chips">${['',...WALL_CATS].map(c=>`<button class="chip${(f.cat||'')===c?' on':''}" data-wcat="${esc(c)}">${esc(c||t('all'))}</button>`).join('')}</div>`;
+    const chips=`<div class="chips rail" data-rail="chips">${['',...WALL_CATS].map(c=>`<button class="chip${(f.cat||'')===c?' on':''}" data-wcat="${esc(c)}">${esc(c||t('all'))}</button>`).join('')}</div>`;
     return `<section class="wrap"><h1>${t('wall_h')}</h1><p class="sub">${t('wall_sub')}</p>${chips}
     ${body(sorted.length?`<div class="wall">${sorted.map(wallCard).join('')}</div>`:empty(t('empty_wall_t'),t('empty_wall_m')),2)}</section>`;
   },
@@ -696,6 +697,87 @@ function body(html,n){
   return html;
 }
 
+/* ---------- interactive sliders ----------
+   Home class slider + Recently Added slider (arrows, dots, drag, snap),
+   subject rails + chip rails (swipeable, active chip scrolls into view).
+   Called at the end of every render(), since render() rebuilds the DOM. */
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function initSliders(){
+  /* keep the active chip visible in swipeable chip rails */
+  document.querySelectorAll('[data-rail="chips"] .chip.on').forEach(c=>{
+    requestAnimationFrame(()=>c.scrollIntoView({behavior:REDUCED?'auto':'smooth',inline:'center',block:'nearest'}));
+  });
+  document.querySelectorAll('[data-slider]').forEach(w=>{
+    const track=w.querySelector('[data-track]'); if(!track) return;
+    const prev=w.querySelector('[data-s-prev]'), next=w.querySelector('[data-s-next]'), dotsBox=w.querySelector('[data-s-dots]');
+    const items=[...track.children]; if(!items.length) return;
+    const dots=[];
+    if(dotsBox){
+      dotsBox.innerHTML='';
+      items.forEach((_,i)=>{
+        const b=document.createElement('button');
+        b.type='button'; b.className='sdot'; b.setAttribute('aria-label','Slide '+(i+1));
+        b.addEventListener('click',()=>goTo(i));
+        dotsBox.appendChild(b); dots.push(b);
+      });
+    }
+    let raf=0;
+    function centerLeft(i){
+      const it=items[Math.max(0,Math.min(items.length-1,i))];
+      return Math.max(0, it.offsetLeft - (track.clientWidth - it.offsetWidth)/2);
+    }
+    function goTo(i){ track.scrollTo({left:centerLeft(i), behavior:REDUCED?'auto':'smooth'}); }
+    function active(){
+      const mid=track.scrollLeft + track.clientWidth/2;
+      let bi=0, bd=Infinity;
+      items.forEach((it,i)=>{ const c=it.offsetLeft + it.offsetWidth/2, d=Math.abs(c-mid); if(d<bd){ bd=d; bi=i; } });
+      return bi;
+    }
+    function update(){
+      raf=0;
+      const i=active(), max=track.scrollWidth - track.clientWidth;
+      dots.forEach((d,j)=>d.classList.toggle('on', j===i));
+      items.forEach((it,j)=>it.classList.toggle('snap-on', j===i));
+      if(prev) prev.disabled = track.scrollLeft <= 4;
+      if(next) next.disabled = track.scrollLeft >= max - 4;
+    }
+    function onScroll(){ if(!raf) raf=requestAnimationFrame(update); }
+    track.addEventListener('scroll', onScroll, {passive:true});
+    if(prev) prev.addEventListener('click', ()=>goTo(active()-1));
+    if(next) next.addEventListener('click', ()=>goTo(active()+1));
+    /* keyboard: left/right arrows move the slider when it has focus */
+    track.tabIndex=0;
+    track.addEventListener('keydown', e=>{
+      if(e.key==='ArrowLeft'){ e.preventDefault(); goTo(active()-1); }
+      if(e.key==='ArrowRight'){ e.preventDefault(); goTo(active()+1); }
+    });
+    /* mouse drag (touch uses native swipe): a drag scrolls, and never opens a card link */
+    let drag=null, moved=false;
+    track.addEventListener('pointerdown', e=>{
+      if(e.pointerType!=='mouse' || e.button!==0) return;
+      drag={x:e.clientX, left:track.scrollLeft}; moved=false;
+      track.classList.add('dragging');
+    });
+    track.addEventListener('pointermove', e=>{
+      if(!drag) return;
+      const dx=e.clientX - drag.x;
+      if(Math.abs(dx)>6) moved=true;
+      track.scrollLeft = drag.left - dx;
+    });
+    function endDrag(){ if(!drag) return; drag=null; track.classList.remove('dragging'); setTimeout(()=>{ moved=false; }, 400); }
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+    track.addEventListener('click', e=>{ if(moved){ e.preventDefault(); e.stopPropagation(); moved=false; } }, true);
+    update();
+  });
+}
+/* whole course card is tappable (its inner button still works on its own) */
+document.addEventListener('click', e=>{
+  const h=e.target.closest('[data-href]');
+  if(!h || e.target.closest('a,button')) return;
+  location.hash=h.dataset.href.slice(1);
+});
+
 /* ---------- router ---------- */
 function render(){
   const h=(location.hash||'#home').slice(1);
@@ -736,6 +818,7 @@ function render(){
   /* Fill the countdown immediately on every render, so it never
      sits on "–" dashes for a second after navigating. */
   tickCd();
+  initSliders();
 }
 let lastView='';
 function onHash(){ render(); const v=(location.hash||'#home'); if(v!==lastView){ if(v==='#courses'||v==='#notice'){ const el=document.querySelector(v); if(el) el.scrollIntoView(); else window.scrollTo(0,0); } else window.scrollTo(0,0); lastView=v; } }
