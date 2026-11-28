@@ -310,3 +310,11 @@ button.btn{font:inherit;cursor:pointer}
 .sc:active,.chip:active{transform:scale(.96)}
 /* whole course card is tappable */
 .course[data-href]{cursor:pointer}
+/* different colour per class card: top bar + number badge + light tint */
+.course{border-top:4px solid var(--cyan)}
+.course-c8{border-top-color:#22B8E6;background:#E8F7FD}
+.course-c8 .course-n{background:#22B8E6;color:var(--navy)}
+.course-c9{border-top-color:#2E9E5B;background:#EAF6EE}
+.course-c9 .course-n{background:#2E9E5B}
+.course-c10{border-top-color:#E67E22;background:#FEF3E8}
+.course-c10 .course-n{background:#E67E22}

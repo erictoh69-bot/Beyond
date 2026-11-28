@@ -507,7 +507,7 @@ const V = {
     const courseCard=n=>{
       const count=state.res.filter(r=>r.cls===String(n)).length;
       const subs=[...new Set(state.res.filter(r=>r.cls===String(n)).map(r=>r.grp))].filter(Boolean);
-      return `<article class="course" data-href="#class${n}"><span class="course-n">${num(n)}</span><h3>${t('cls')} ${num(n)}</h3>
+      return `<article class="course course-c${n}" data-href="#class${n}"><span class="course-n">${num(n)}</span><h3>${t('cls')} ${num(n)}</h3>
       <p>${state.status==='ok'?rc(count):'…'}${subs.length?' · '+subs.join(', '):''}</p>
       <a class="btn" href="#class${n}">${t('cls')} ${num(n)} →</a></article>`;
     };
