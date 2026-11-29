@@ -21,6 +21,34 @@ const NEW_DAYS = 7;
    correct option (0-3), exp = short explanation shown in the result.
    To add a set, copy one set object, change id/title/questions. */
 const MCQ_SETS = [
+{id:"math-set-function-1",cls:"10",subject:"Math",title:"General Math — Exercise 2: Set and Function",desc:"Exercise 2: Set and Function. English Version.",
+  questions:[
+  {"q": "Which is the set-builder method form of B = {1, 2, 3, 4, 5, 6}?", "options": ["{x : x ∈ N and x < 6}", "{x : x ∈ N and 1 < x < 6}", "{x : x ∈ N and 1 ≤ x ≤ 6}", "{x : x ∈ N and x > 1}"], "answer": 2, "exp": "The elements of set B are 1 or greater than 1, and 6 or smaller than 6.\n∴ B = {1, 2, 3, 4, 5, 6}\nB = {x : x ∈ N and 1 ≤ x ≤ 6}"},
+  {"q": "What is a set of the form {x ∈ N : 9 < x < 10} called?", "options": ["finite set", "infinite set", "empty set", "disjoint set"], "answer": 2, "exp": "Let A = {x ∈ N : 9 < x < 10}, that is, the set of all natural numbers greater than 9 and smaller than 10. But there is no natural number greater than 9 and smaller than 10. Therefore, the set {x ∈ N : 9 < x < 10} is an empty set.\n∴ A = {}"},
+  {"q": "A set whose number of elements can be determined by counting is called—", "options": ["parallel set", "finite set", "infinite set", "number set"], "answer": 1, "exp": "A set whose number of elements can be determined by counting is called a finite set."},
+  {"q": "What symbol is used to show a subset in a Venn diagram?", "options": ["Circular or triangular region", "'U' or 'C' symbol", "'⊂' or '⊆' symbol", "Rectangular or square region"], "answer": 0, "exp": "In a Venn diagram, a circular or triangular region is used for a subset."},
+  {"q": "If the number of subsets of set A is 32, what is the number of elements of set A?", "options": ["3", "4", "8", "5"], "answer": 3, "exp": "We know that if the number of elements of a set is n, the number of its subsets is 2ⁿ. The number of elements of set A is 5.\n2ⁿ = 32\n2ⁿ = 2⁵\n∴ n = 5"},
+  {"q": "Which is the symbol of a proper subset?", "options": ["⊂", "∈", "⊆", "∉"], "answer": 0, "exp": "According to the conventional rule, the symbol of a proper subset is ⊂."},
+  {"q": "If A = {x : x is a factor of 6} and B = {x : x is a multiple of 3 and x ≤ 6}, which of the following is A \\ B?", "options": ["{1, 2, 3}", "{1, 2, 3, 6}", "{1, 2}", "{1, 3}"], "answer": 2, "exp": "A = {1, 2, 3, 6}\nB = {3, 6}\n∴ A \\ B = {1, 2, 3, 6} \\ {3, 6}\nA \\ B = {1, 2}"},
+  {"q": "If the elements of two or more sets are the same, they are called—", "options": ["equality of sets", "inequality of sets", "difference of sets", "empty set"], "answer": 0, "exp": "If the elements of two or more sets are the same, they are called equality of sets."},
+  {"q": "Which of the following is the complement of set B?", "options": ["B′ = U \\ B", "B′ = B \\ U", "B′ = U ∪ B", "B′ = U ∩ B"], "answer": 0, "exp": "The complement of set B is B′ = U \\ B."},
+  {"q": "If U = {4, 5, 6, 7, 8}, A = {4, 5, 6}, B = {7, 8}, what is the value of A′ ∪ B′?", "options": ["{8, 9}", "{4, 5, 6, 7, 8}", "{4, 5, 6}", "{7, 8}"], "answer": 1, "exp": "A′ = U − A\nA′ = {7, 8}\nB′ = U − B\nB′ = {4, 5, 6}\n∴ A′ ∪ B′ = {7, 8} ∪ {4, 5, 6}\nA′ ∪ B′ = {4, 5, 6, 7, 8}"},
+  {"q": "If D = {2, e}, which of the following is P(D)?", "options": ["{{2}, {e}, {2, e}, ∅}", "{{2}, {e}, ∅}", "{2}, {e}", "{2, e}"], "answer": 0, "exp": "D = {2, e}\n∴ P(D) = {{2}, {e}, {2, e}, ∅}"},
+  {"q": "How many elements are there in the power set of ∅?", "options": ["3", "2", "0", "1"], "answer": 3, "exp": "The power set of the empty set has 1 element.\n2⁰ = 1"},
+  {"q": "If A = {x ∈ N : 13 < x < 17 and x is a prime number}, what is the number of members of P(A)?", "options": ["3", "0", "1", "2"], "answer": 2, "exp": "Here, A = {x ∈ N : 13 < x < 17 and x is a prime number}. That is, the set of all natural prime numbers greater than 13 and smaller than 17. But according to the given condition, there is no prime number greater than 13 and smaller than 17. So, the number of elements of A is n = 0.\nA = ∅\nNumber of members of P(A) = 2⁰\n2⁰ = 1"},
+  {"q": "If A = {3, 4, 5}, B = {4, 5, 6}, what is P(A ∩ B)?", "options": ["{{2, 4, 5}, {4}, {5}, ∅}", "{{4}, {5}, ∅}", "{{4, 5}, {4}, {5}}", "{{4, 5}, {4}, {5}, ∅}"], "answer": 0, "exp": "A ∩ B = {3, 4, 5} ∩ {4, 5, 6}\nA ∩ B = {4, 5}\n∴ P(A ∩ B) = {{2, 4, 5}, {4}, {5}, ∅}"},
+  {"q": "If P = {1}, Q = {2, 3} and R = {3, 4}, what is the value of P × (Q ∩ R)?", "options": ["{(1, 2)}", "{(1, 2, 3, 4)}", "{(1, 2), (1, 3), (1, 4)}", "{(1, 3)}"], "answer": 3, "exp": "Q ∩ R = {2, 3} ∩ {3, 4}\nQ ∩ R = {3}\n∴ P × (Q ∩ R) = {1} × {3}\nP × (Q ∩ R) = {(1, 3)}"},
+  {"q": "If A = {2, 3, 4} and B = {1, 3}, then —\ni. A ∩ B = {3}\nii. A \\ B = {2, 4}\niii. The number of elements of (A × B) is 5.\nWhich of the following is correct?", "options": ["i, ii and iii", "ii and iii", "i and iii", "i and ii"], "answer": 3, "exp": "So, the correct answer is i and ii.\nA ∩ B = {3} (correct)\nA \\ B = {2, 4} (correct)\nNumber of elements of (A × B) = 3 × 2\n3 × 2 = 6 (wrong)"},
+  {"q": "If M = {x ∈ N : 1 ≤ x < 6}, then —\ni. The number of elements of set M is 5\nii. The number of proper subsets of set M is 32\niii. There are 3 prime numbers in set M.\nWhich of the following is correct?", "options": ["ii and iii", "i, ii and iii", "i and ii", "i and iii"], "answer": 3, "exp": "So, the correct answer is i and iii.\nM = {1, 2, 3, 4, 5}\nNumber of elements = 5 (correct)\nNumber of proper subsets = 2⁵ − 1\n2⁵ − 1 = 32 (wrong)\nThe prime numbers are {2, 3, 5}, that is, 3 in number (correct)"},
+  {"q": "If A = {x ∈ N : 1 ≤ x ≤ 5}, what is the number of elements of P(A)?", "options": ["16", "8", "32", "64"], "answer": 2, "exp": "Here, the number of elements of the set is n = 5. We know that the number of elements of a power set is 2ⁿ.\nA = {x ∈ N : 1 ≤ x ≤ 5}\nA = {1, 2, 3, 4, 5}\n∴ Number of elements of P(A) = 2⁵\n2⁵ = 32"},
+  {"q": "If P ∩ Q = ∅, then P and Q are mutually —", "options": ["intersection", "universal set", "subset", "disjoint set"], "answer": 3, "exp": "If there is no common element between two sets, then the two sets are mutually disjoint sets. So, if P ∩ Q = ∅, then P and Q are mutually disjoint sets."},
+  {"q": "What is A ∩ B in the set-builder method?", "options": ["{x : x ∈ A and x ∈ B}", "{x : x ∈ A or x ∈ B}", "{x : x ∈ A and x ∉ B}", "{x : x ∉ A and x ∉ B}"], "answer": 0, "exp": "By the set-builder method, A ∩ B = {x : x ∈ A and x ∈ B}."},
+  {"q": "The set formed by taking all the elements of two or more sets is called —", "options": ["difference of sets", "empty set", "complement of a set", "union"], "answer": 3, "exp": "A set formed by taking all the elements of two or more sets is called the union."},
+  {"q": "Which of the following is true for the shaded part?", "options": ["A ∩ B", "A ∪ B", "A \\ B", "B \\ A"], "answer": 0, "exp": "", "diagram": "venn"},
+  {"q": "If the number of elements of P(A) is 1/2⁻²ⁿ, what is the number of elements of A?", "options": ["2ⁿ", "2²ⁿ", "n", "2n"], "answer": 3, "exp": "We know that if the number of elements of a set is m, then the number of elements of its power set is 2ᵐ. By the laws of indices, 1/2⁻²ⁿ = 2²ⁿ. Since the number of elements of the power set is 2²ⁿ, the number of elements of the original set A is 2n.\nNumber of elements of P(A) = 1/2⁻²ⁿ\n1/2⁻²ⁿ = 2²ⁿ"},
+  {"q": "If A = {1, 3, 5, 7, 9}, B = {5, 7}, which of the following is the number of elements of P(A − B)?", "options": ["3", "4", "8", "16"], "answer": 2, "exp": "A = {1, 3, 5, 7, 9}, B = {5, 7}\nA − B = {1, 3, 9}\nNumber of elements of (A − B) is 3\nNumber of elements of P(A − B) = 2³\n2³ = 8"},
+  {"q": "If U is the universal set and set A is a subset of U, then mathematically Aᶜ = what?", "options": ["U + 1", "U \\ A²", "U + A²", "U \\ A"], "answer": 3, "exp": "If U is the universal set and set A is a subset of U, then the set formed by all the elements outside A is called the complement of set A. The complement of A is denoted by Aᶜ or A′.\nAᶜ = U \\ A"},
+ ]},
 { id:"chem-ssc-1", cls:"10", subject:"Chemistry", title:"SSC Chemistry — Set 1", desc:"Concepts of Chemistry. English Version.",
   questions:[
   {q:"Who is called the father of modern chemistry? Or, which scientist is called the father of modern chemistry?",options:["Niels Bohr","Lavoisier","Democritus","Jabir ibn Hayyan"],answer:1,exp:"Antoine Lavoisier began the practice of chemistry to uncover the true mystery of chemistry, so he is called the father of modern chemistry. Jabir ibn Hayyan is the father of chemistry (not modern); Democritus gave the idea of the atom."},
@@ -177,6 +205,10 @@ const MCQ_SETS = [
   {"q":"নিচের উদ্দীপকের আলোকে পরবর্তী দুইটি প্রশ্নের উত্তর দাও:\nরাফি শহরে বড় হলেও ছুটিতে গ্রামের বাড়িতে যায়। সেখানে সে নদী, খাল, মাঠ, বন, বাগান দেখে মুগ্ধ হয়ে যায়। প্রকৃতির প্রতি গভীর ভালোবাসা অনুভব করে, কৌতূহলী হয়ে সে নানা জিনিস বানানোর চেষ্টা করে। গ্রামের ছেলেদের সাথে গোরু-ছাগল চরিয়ে আর বিরামহীন খেলাধুলা করে তার দিন কেটে যায়।\nরাফির সাথে 'আম-আঁটির ভেঁপু' গল্পের কোন চরিত্রের মিল পাওয়া যায়?","options":["দুর্গা","রিমন","রিতা","অপু"],"answer":3,"exp":""},
   {"q":"নিচের উদ্দীপকের আলোকে পরবর্তী দুইটি প্রশ্নের উত্তর দাও:\nরাফি শহরে বড় হলেও ছুটিতে গ্রামের বাড়িতে যায়। সেখানে সে নদী, খাল, মাঠ, বন, বাগান দেখে মুগ্ধ হয়ে যায়। প্রকৃতির প্রতি গভীর ভালোবাসা অনুভব করে, কৌতূহলী হয়ে সে নানা জিনিস বানানোর চেষ্টা করে। গ্রামের ছেলেদের সাথে গোরু-ছাগল চরিয়ে আর বিরামহীন খেলাধুলা করে তার দিন কেটে যায়।\nউদ্দীপকে 'আম-আঁটির ভেঁপু' গল্পের যে দিকটি অনুপস্থিত-\n(i) দারিদ্র্যের চিত্র\n(ii) প্রকৃতি ঘনিষ্ঠতা\n(iii) দুরন্তপনা ও কৌতূহলপ্রবণ\nনিচের কোনটি সঠিক?","options":["i","iii","i, ii","ii, iii"],"answer":0,"exp":""}
  ]},];
+/* Venn diagram for the General Math Set & Function Q22 (shaded part = A ∩ B).
+   Inline SVG — snapshot pushes are UTF-8 only, so no PNG is used. */
+const VENN=`<svg class="venn" viewBox="0 0 200 120" role="img" aria-label="Venn diagram of two overlapping sets A and B, the overlapping part shaded"><path d="M100,26.5 A45,45 0 0 1 100,93.5 A45,45 0 0 0 100,26.5 Z" fill="#B9C4CE"/><circle cx="70" cy="60" r="45" fill="none" stroke="#0B1F3A" stroke-width="2.5"/><circle cx="130" cy="60" r="45" fill="none" stroke="#0B1F3A" stroke-width="2.5"/><text x="50" y="67" font-size="24" font-weight="700" fill="#0B1F3A">A</text><text x="140" y="67" font-size="24" font-weight="700" fill="#0B1F3A">B</text></svg>`;
+
 /* ---------- SSC 2027 exam routine (final, approved 24 Aug 2026) ----------
    The PDF sent earlier (memo আশিবো/প্রশা/২০১০/, dated 14/05/2026) was the
    OLD proposed routine starting 7 Jan 2027 — the board replaced it on
@@ -624,10 +656,11 @@ const V = {
         if(ok) score++;
         const cls2=picked==null?'unans':ok?'ok':'bad';
         const your=picked==null?t('mcq_notanswered'):esc(qq.options[picked]);
-        return `<div class="q ${cls2}"><p><strong>${num(i+1)}.</strong> ${esc(qq.q)}</p>
+        return `<div class="q ${cls2}"><p><strong>${num(i+1)}.</strong> ${esc(qq.q).replace(/\n/g,'<br>')}</p>${qq.diagram==='venn'?VENN:''}
+
         <p class="meta">${t('mcq_your')}: <strong>${your}</strong></p>
         <p class="meta">${t('mcq_right')}: <strong>${esc(qq.options[qq.answer])}</strong></p>
-        ${qq.exp?`<p class="meta">${esc(qq.exp)}</p>`:''}</div>`;
+        ${qq.exp?`<p class="meta">${esc(qq.exp).replace(/\n/g,'<br>')}</p>`:''}</div>`;
       }).join('');
       const pct=Math.round(score/total*100);
       const unans=set.questions.filter((qq,i)=>m.answers[i]==null).length;
@@ -640,7 +673,7 @@ const V = {
       <button type="button" class="btn ghost" data-mcq-back>${t('mcq_back')}</button></div></section>`;
     }
     const answered=Object.keys(m.answers).length;
-    const qs=set.questions.map((qq,i)=>`<div class="q"><p><strong>${num(i+1)}.</strong> ${esc(qq.q)}</p>
+    const qs=set.questions.map((qq,i)=>`<div class="q"><p><strong>${num(i+1)}.</strong> ${esc(qq.q).replace(/\n/g,'<br>')}</p>${qq.diagram==='venn'?VENN:''}
       <div class="opts">${qq.options.map((o,j)=>`<label><input type="radio" name="mq${i}" value="${j}" data-mcq-q="${i}"${m.answers[i]===j?' checked':''}> ${esc(o)}</label>`).join('')}</div></div>`).join('');
     return `<section class="wrap narrow2"><h1>${esc(set.title)}</h1><p class="sub">${esc(set.desc)} · ${total} ${t('mcq_q')} · ${total} ${t('mcq_marks')}</p>
     <label class="mcq-name">${t('mcq_name')}<input type="text" id="mcqname" value="${esc(m.name)}" placeholder=""></label>

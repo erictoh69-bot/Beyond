@@ -318,3 +318,5 @@ button.btn{font:inherit;cursor:pointer}
 .course-c9 .course-n{background:#2E9E5B}
 .course-c10{border-top-color:#E67E22;background:#FEF3E8}
 .course-c10 .course-n{background:#E67E22}
+
+.venn{display:block;width:min(280px,80%);height:auto;margin:4px auto 12px}
