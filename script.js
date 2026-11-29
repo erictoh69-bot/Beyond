@@ -207,7 +207,7 @@ const MCQ_SETS = [
  ]},];
 /* Venn diagram for the General Math Set & Function Q22 (shaded part = A ∩ B).
    Inline SVG — snapshot pushes are UTF-8 only, so no PNG is used. */
-const VENN=`<svg class="venn" viewBox="0 0 200 120" role="img" aria-label="Venn diagram of two overlapping sets A and B, the overlapping part shaded"><path d="M100,26.5 A45,45 0 0 1 100,93.5 A45,45 0 0 0 100,26.5 Z" fill="#B9C4CE"/><circle cx="70" cy="60" r="45" fill="none" stroke="#0B1F3A" stroke-width="2.5"/><circle cx="130" cy="60" r="45" fill="none" stroke="#0B1F3A" stroke-width="2.5"/><text x="50" y="67" font-size="24" font-weight="700" fill="#0B1F3A">A</text><text x="140" y="67" font-size="24" font-weight="700" fill="#0B1F3A">B</text></svg>`;
+const VENN=`<svg class="venn" viewBox="0 0 200 120" role="img" aria-label="Venn diagram of two overlapping sets A and B, the overlapping part shaded"><path d="M100,26.5 A45,45 0 0 1 100,93.5 A45,45 0 0 0 100,26.5 Z" fill="#8B9CB0"/><circle cx="70" cy="60" r="45" fill="none" stroke="#0B1F3A" stroke-width="2.5"/><circle cx="130" cy="60" r="45" fill="none" stroke="#0B1F3A" stroke-width="2.5"/><text x="50" y="67" font-size="24" font-weight="700" fill="#0B1F3A">A</text><text x="140" y="67" font-size="24" font-weight="700" fill="#0B1F3A">B</text></svg>`;
 
 /* ---------- SSC 2027 exam routine (final, approved 24 Aug 2026) ----------
    The PDF sent earlier (memo আশিবো/প্রশা/২০১০/, dated 14/05/2026) was the
