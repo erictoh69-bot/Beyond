@@ -344,3 +344,4 @@ button.btn{font:inherit;cursor:pointer}
   .proctor-video{width:84px}
   .proctor-recal{padding:8px 10px;font-size:.82rem}
 }
+.proctor-mode-note{display:inline-block;background:#FFF3D6;border:1px solid #E6A817;color:#7A5510;border-radius:999px;padding:7px 12px;font-weight:700;font-size:.88rem;margin:8px 0}
