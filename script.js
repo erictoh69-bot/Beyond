@@ -274,7 +274,7 @@ en:{ nav_home:'Home',nav_all:'All Files',nav_class8:'Class 8',nav_class9:'Class 
 notice_h:'BEYOND Notice',notice_empty:'New resources and exam news will appear here.',
 courses_h:'Learn by class',courses_sub:'Pick your class and start — notes, questions and practice, chapter by chapter.',
 mcq_h:'MCQ Exam',mcq_sub:'Practice with exam-style MCQs. All questions are on one page, top to bottom — answer them all, submit, and see your marks at once.',
-mcq_sets:'Choose a set',mcq_q:'questions',mcq_marks:'marks',mcq_start:'Start exam →',mcq_name:'Your name (optional)',mcq_answered:'Answered',mcq_submit:'Submit exam',mcq_result:'Your result',mcq_out_of:'out of',mcq_correct:'Correct',mcq_wrong:'Wrong',mcq_notanswered:'Not answered',mcq_your:'Your answer',mcq_right:'Correct answer',mcq_retry:'Try again',mcq_back:'← Back to all sets',mcq_last:'Last score',
+mcq_sets:'Choose a set',mcq_q:'questions',mcq_marks:'marks',mcq_start:'Start exam →',mcq_name:'Your name (optional)',mcq_answered:'Answered',mcq_submit:'Submit exam',mcq_result:'Your result',mcq_out_of:'out of',mcq_correct:'Correct',mcq_wrong:'Wrong',mcq_notanswered:'Not answered',mcq_your:'Your answer',mcq_right:'Correct answer',mcq_retry:'Try again',mcq_back:'← Back to all sets',mcq_last:'Last score',proctor_h:'Camera proctoring',proctor_sub:'This exam uses your front camera to flag suspicious behaviour: no face, more than one person, head turned, head up/down, eyes looking away, or switching tabs/apps.',proctor_privacy:'Privacy: the camera is checked only inside this browser on your device. No photo or video is uploaded or saved. Alerts are flags for review, not proof of cheating.',proctor_enable:'Turn on camera & start',proctor_starting:'Starting camera…',proctor_calibrating:'Look at the screen normally — calibrating…',proctor_ready:'Camera ready',proctor_normal:'Normal',proctor_warning:'Warning',proctor_alert:'Alert',proctor_alerts:'Alerts',proctor_risk:'Risk',proctor_no_face:'No face detected',proctor_multiple:'Multiple people',proctor_head_turned:'Head turned',proctor_head_down:'Head down',proctor_head_up:'Head up',proctor_eyes_away:'Eyes looking away',proctor_tab:'Tab/app switched',proctor_camera_off:'Camera turned off',proctor_error:'Camera could not start. Allow camera permission, close other apps using the camera, then try again.',proctor_unsupported:'This browser does not support camera proctoring. Use the latest Chrome on Android or a computer browser.',proctor_summary:'Proctoring summary',proctor_no_alerts:'No proctoring alerts.',proctor_recalibrate:'Recalibrate',
 routine_h:'SSC Exam Routine 2027',routine_sub:'Written exams 14 March – 15 April 2027. Every written exam starts at 10:00 AM.',routine_days:'Days to go',routine_days_end:'Days left (last exam)',routine_hours:'Hours',routine_mins:'Minutes',routine_secs:'Seconds',routine_starts:'SSC 2027 starts 14 March 2027, 10:00 AM',routine_live:'Exams are on now — last exam 15 April',routine_done:'SSC 2027 exams are over',routine_th_subject:'Subject',routine_th_code:'Code',routine_th_date:'Date & Day',routine_practical_h:'Practical exams',routine_practical:'All practical exams, including Music, must be completed by 22 April 2027 at your own exam centre. Practicals start at 10:00 AM every day.',routine_note:'Final routine approved by the Ministry of Education on 24 August 2026. The board may change the dates if needed.',
 contact_h:'Contact Us',contact_sub:'Send a message, feedback or a suggestion — your teacher will read it.',
 all_h:'All Files',all_sub:'Every resource in one place — filter by class, subject, chapter or type.',
@@ -308,7 +308,7 @@ bn:{ nav_home:'হোম',nav_all:'সব ফাইল',nav_class8:'ক্লা
 notice_h:'BEYOND নোটিশ',notice_empty:'নতুন রিসোর্স আর পরীক্ষার খবর এখানে দেখা যাবে।',
 courses_h:'ক্লাস অনুযায়ী শেখো',courses_sub:'তোমার ক্লাস বেছে নাও আর শুরু করো — নোট, প্রশ্ন আর প্র্যাকটিস, অধ্যায় অনুযায়ী।',
 mcq_h:'MCQ পরীক্ষা',mcq_sub:'পরীক্ষার মতো MCQ দিয়ে প্র্যাকটিস করো। সব প্রশ্ন এক পেজে, উপর থেকে নিচে থাকবে — সবগুলোর উত্তর দিয়ে সাবমিট করলেই মার্কস দেখতে পাবে।',
-mcq_sets:'সেট বেছে নাও',mcq_q:'টি প্রশ্ন',mcq_marks:'মার্কস',mcq_start:'পরীক্ষা শুরু করো →',mcq_name:'তোমার নাম (ঐচ্ছিক)',mcq_answered:'উত্তর দিয়েছো',mcq_submit:'পরীক্ষা জমা দাও',mcq_result:'তোমার ফলাফল',mcq_out_of:'এর মধ্যে',mcq_correct:'সঠিক',mcq_wrong:'ভুল',mcq_notanswered:'উত্তর দাওনি',mcq_your:'তোমার উত্তর',mcq_right:'সঠিক উত্তর',mcq_retry:'আবার চেষ্টা করো',mcq_back:'← সব সেটে ফিরে যাও',mcq_last:'শেষ স্কোর',
+mcq_sets:'সেট বেছে নাও',mcq_q:'টি প্রশ্ন',mcq_marks:'মার্কস',mcq_start:'পরীক্ষা শুরু করো →',mcq_name:'তোমার নাম (ঐচ্ছিক)',mcq_answered:'উত্তর দিয়েছো',mcq_submit:'পরীক্ষা জমা দাও',mcq_result:'তোমার ফলাফল',mcq_out_of:'এর মধ্যে',mcq_correct:'সঠিক',mcq_wrong:'ভুল',mcq_notanswered:'উত্তর দাওনি',mcq_your:'তোমার উত্তর',mcq_right:'সঠিক উত্তর',mcq_retry:'আবার চেষ্টা করো',mcq_back:'← সব সেটে ফিরে যাও',mcq_last:'শেষ স্কোর',proctor_h:'ক্যামেরা প্রোক্টরিং',proctor_sub:'এই পরীক্ষায় সামনের ক্যামেরা দিয়ে সন্দেহজনক আচরণ ধরা হবে: মুখ না থাকা, একাধিক মানুষ, মাথা ঘোরানো, মাথা উপরে/নিচে, চোখ অন্যদিকে, অথবা ট্যাব/অ্যাপ বদলানো।',proctor_privacy:'গোপনীয়তা: ক্যামেরা শুধু তোমার ডিভাইসের এই ব্রাউজারেই যাচাই হয়। কোনো ছবি বা ভিডিও আপলোড বা সেভ হয় না। অ্যালার্ট মানেই প্রমাণ নয়, শুধু যাচাইয়ের জন্য সতর্কবার্তা।',proctor_enable:'ক্যামেরা চালু করে শুরু করো',proctor_starting:'ক্যামেরা চালু হচ্ছে…',proctor_calibrating:'স্ক্রিনের দিকে স্বাভাবিকভাবে তাকাও — ক্যালিব্রেশন হচ্ছে…',proctor_ready:'ক্যামেরা প্রস্তুত',proctor_normal:'স্বাভাবিক',proctor_warning:'সতর্কবার্তা',proctor_alert:'অ্যালার্ট',proctor_alerts:'অ্যালার্ট',proctor_risk:'ঝুঁকি',proctor_no_face:'মুখ দেখা যাচ্ছে না',proctor_multiple:'একাধিক মানুষ',proctor_head_turned:'মাথা ঘোরানো',proctor_head_down:'মাথা নিচে',proctor_head_up:'মাথা উপরে',proctor_eyes_away:'চোখ অন্যদিকে',proctor_tab:'ট্যাব/অ্যাপ বদলানো',proctor_camera_off:'ক্যামেরা বন্ধ হয়ে গেছে',proctor_error:'ক্যামেরা চালু করা যায়নি। ক্যামেরার অনুমতি দাও, ক্যামেরা ব্যবহার করা অন্য অ্যাপ বন্ধ করো, তারপর আবার চেষ্টা করো।',proctor_unsupported:'এই ব্রাউজারে ক্যামেরা প্রোক্টরিং চলবে না। Android-এ সর্বশেষ Chrome অথবা কম্পিউটারের ব্রাউজার ব্যবহার করো।',proctor_summary:'প্রোক্টরিং সারাংশ',proctor_no_alerts:'কোনো প্রোক্টরিং অ্যালার্ট হয়নি।',proctor_recalibrate:'আবার ক্যালিব্রেট করো',
 routine_h:'এসএসসি পরীক্ষার রুটিন ২০২৭',routine_sub:'লিখিত পরীক্ষা ১৪ মার্চ – ১৫ এপ্রিল ২০২৭। সব লিখিত পরীক্ষা সকাল ১০:০০টায় শুরু।',routine_days:'দিন বাকি',routine_days_end:'শেষ পরীক্ষার দিন বাকি',routine_hours:'ঘণ্টা',routine_mins:'মিনিট',routine_secs:'সেকেন্ড',routine_starts:'এসএসসি ২০২৭ শুরু ১৪ মার্চ ২০২৭, সকাল ১০:০০টা',routine_live:'পরীক্ষা চলছে — শেষ পরীক্ষা ১৫ এপ্রিল',routine_done:'এসএসসি ২০২৭ পরীক্ষা শেষ',routine_th_subject:'বিষয়',routine_th_code:'কোড',routine_th_date:'তারিখ ও দিন',routine_practical_h:'ব্যবহারিক পরীক্ষা',routine_practical:'সঙ্গীতসহ সকল বিষয়ের ব্যবহারিক পরীক্ষা ২২ এপ্রিল ২০২৭-এর মধ্যে নিজ কেন্দ্রে শেষ করতে হবে। ব্যবহারিক পরীক্ষা প্রতিদিন সকাল ১০:০০টায় শুরু।',routine_note:'২৪ আগস্ট ২০২৬ শিক্ষা মন্ত্রণালয়ের অনুমোদিত চূড়ান্ত রুটিন। প্রয়োজনে বোর্ড তারিখ পরিবর্তন করতে পারে।',
 contact_h:'যোগাযোগ',contact_sub:'মেসেজ, মতামত বা পরামর্শ পাঠাও — তোমার শিক্ষক পড়বেন।',
 all_h:'সব ফাইল',all_sub:'সব রিসোর্স এক জায়গায় — ক্লাস, বিষয়, অধ্যায় বা ধরন দিয়ে ফিল্টার করো।',
@@ -351,10 +351,228 @@ chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1
 };
 const TILES = [['qbank','tile_qbank','#qbank','book'],['class','tile_class','#courses','users'],['mcq','tile_exam','#mcq','exam'],['all','tile_pdf','#all','pdf'],['notice','tile_notice','#notice','notice'],['contact','tile_contact','#contact','chat']];
 const tilesHtml = () => `<div class="tiles">${TILES.map(([,k,h,ic])=>`<a class="tile" href="${h}"><span class="tile-ic">${TILE_ICONS[ic]}</span><span>${t(k)}</span></a>`).join('')}</div>`;
-const state = { res:[], wall:[], status:'loading', q:'', f:{}, lang: store.get('beyond-lang')==='en' ? 'en' : 'bn', mcq:{ setId:null, answers:{}, submitted:false, name:'' } };
+const state = { res:[], wall:[], status:'loading', q:'', f:{}, lang: store.get('beyond-lang')==='en' ? 'en' : 'bn', mcq:{ setId:null, answers:{}, submitted:false, name:'', phase:'sets', proctorSummary:null } };
 const mcqSet = () => MCQ_SETS.find(s=>s.id===state.mcq.setId) || null;
 const mcqLast = id => { try{ const v=JSON.parse(store.get('beyond-mcq-last')||'{}'); return v[id]||null; }catch(e){ return null; } };
 const mcqSaveLast = (id,score,total) => { try{ const v=JSON.parse(store.get('beyond-mcq-last')||'{}'); v[id]={score,total,at:Date.now()}; store.set('beyond-mcq-last',JSON.stringify(v)); }catch(e){} };
+
+/* ---------- MCQ camera proctoring (on-device only) ----------
+   Browser version of the Python/OpenCV/MediaPipe cheating detector.
+   MediaPipe Face Mesh runs locally; no frame, photo or video leaves
+   the student's device. A violation must last 1.5 seconds before an
+   alert is logged, so a quick glance does not count. */
+const PROCTOR = {
+  HOLD_MS: 1500,
+  BEEP_COOLDOWN_MS: 2000,
+  CALIBRATION_FRAMES: 30,
+  YAW_LIMIT: 0.13,
+  PITCH_LIMIT: 0.12,
+  GAZE_LIMIT: 0.16,
+  CDN: 'https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh@0.4.1633559619'
+};
+const proctor = {
+  stream:null, video:null, mesh:null, raf:0, busy:false, lastSent:0,
+  status:'idle', reason:'', detail:'', calib:[], base:null,
+  violationSince:0, alertLogged:false, lastBeep:0, alerts:[], risk:0,
+  lastTick:0, audio:null, starting:false
+};
+function proctorReset(){
+  proctor.status='idle'; proctor.reason=''; proctor.detail='';
+  proctor.calib=[]; proctor.base=null; proctor.violationSince=0;
+  proctor.alertLogged=false; proctor.lastBeep=0; proctor.alerts=[];
+  proctor.risk=0; proctor.lastTick=0;
+}
+function proctorStop(){
+  if(proctor.raf) cancelAnimationFrame(proctor.raf);
+  proctor.raf=0; proctor.busy=false;
+  if(proctor.stream) proctor.stream.getTracks().forEach(tr=>{ try{ tr.stop(); }catch(e){} });
+  proctor.stream=null;
+  if(proctor.video){ try{ proctor.video.pause(); }catch(e){} proctor.video.srcObject=null; }
+  if(proctor.mesh && proctor.mesh.close){ try{ proctor.mesh.close(); }catch(e){} }
+  proctor.mesh=null; proctor.starting=false;
+  if(proctor.status!=='error') proctor.status='idle';
+}
+function proctorSummary(){
+  return { alerts: proctor.alerts.slice(), risk: Math.round(proctor.risk) };
+}
+function proctorBeep(){
+  try{
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC) return;
+    if(!proctor.audio) proctor.audio = new AC();
+    if(proctor.audio.state==='suspended') proctor.audio.resume();
+    const ctx=proctor.audio, osc=ctx.createOscillator(), gain=ctx.createGain();
+    osc.type='sine'; osc.frequency.value=1000;
+    gain.gain.setValueAtTime(0.12, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime+0.35);
+    osc.connect(gain); gain.connect(ctx.destination);
+    osc.start(); osc.stop(ctx.currentTime+0.36);
+    if(navigator.vibrate) navigator.vibrate(120);
+  }catch(e){}
+}
+function proctorLoadMesh(){
+  if(window.FaceMesh) return Promise.resolve();
+  return new Promise((resolve,reject)=>{
+    const old=document.querySelector('script[data-beyond-facemesh]');
+    if(old){ old.addEventListener('load',resolve,{once:true}); old.addEventListener('error',reject,{once:true}); return; }
+    const sc=document.createElement('script');
+    sc.src=PROCTOR.CDN+'/face_mesh.js';
+    sc.async=true; sc.dataset.beyondFacemesh='1';
+    sc.onload=resolve; sc.onerror=reject;
+    document.head.appendChild(sc);
+    setTimeout(()=>{ if(!window.FaceMesh) reject(new Error('FaceMesh load timeout')); },20000);
+  });
+}
+function proctorMetrics(lm){
+  const nose=lm[1], left=lm[234], right=lm[454], top=lm[10], chin=lm[152];
+  const yaw=(nose.x-left.x)/Math.max(right.x-left.x,0.001);
+  const pitch=(nose.y-top.y)/Math.max(chin.y-top.y,0.001);
+  const lRatio=(lm[468].x-lm[33].x)/Math.max(lm[133].x-lm[33].x,0.001);
+  const rRatio=(lm[473].x-lm[362].x)/Math.max(lm[263].x-lm[362].x,0.001);
+  return { yaw, pitch, gaze:(lRatio+rRatio)/2 };
+}
+function proctorReasonText(key){ return key ? t('proctor_'+key) : ''; }
+function proctorPaint(){
+  const box=document.getElementById('proctorBox');
+  if(!box) return;
+  const statusEl=document.getElementById('proctorStatus');
+  const metaEl=document.getElementById('proctorMeta');
+  const riskEl=document.getElementById('proctorRiskFill');
+  let label=t('proctor_normal'), cls='ok';
+  if(proctor.status==='starting'){ label=t('proctor_starting'); cls='warn'; }
+  else if(proctor.status==='calibrating'){ label=t('proctor_calibrating'); cls='warn'; }
+  else if(proctor.status==='error'){ label=t('proctor_error'); cls='bad'; }
+  else if(proctor.reason && proctor.alertLogged){ label=t('proctor_alert')+': '+proctorReasonText(proctor.reason); cls='bad'; }
+  else if(proctor.reason){ label=t('proctor_warning')+': '+proctorReasonText(proctor.reason); cls='warn'; }
+  box.className='proctor-box '+cls;
+  if(statusEl) statusEl.textContent=label;
+  if(metaEl) metaEl.textContent=t('proctor_alerts')+': '+num(proctor.alerts.length)+' · '+t('proctor_risk')+': '+num(Math.round(proctor.risk))+'%'+(proctor.detail?' · '+proctor.detail:'');
+  if(riskEl){ riskEl.style.width=Math.round(proctor.risk)+'%'; riskEl.className=proctor.risk<35?'low':proctor.risk<70?'mid':'high'; }
+}
+function proctorAttach(){
+  const el=document.getElementById('proctorVideo');
+  if(el && proctor.stream && el.srcObject!==proctor.stream){
+    el.srcObject=proctor.stream;
+    el.play().catch(()=>{});
+  }
+  proctorPaint();
+}
+function proctorLog(key){
+  proctor.alerts.push({ key, at:new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}) });
+}
+function proctorOnResults(res){
+  if(!proctor.stream) return;
+  const faces=(res && res.multiFaceLandmarks) || [];
+  const now=performance.now();
+  const dt=proctor.lastTick ? Math.min(0.5,(now-proctor.lastTick)/1000) : 0;
+  proctor.lastTick=now;
+  let reason='';
+  proctor.detail='';
+  if(faces.length===0) reason='no_face';
+  else if(faces.length>1) reason='multiple';
+  if(faces.length===1){
+    const m=proctorMetrics(faces[0]);
+    if(proctor.status==='calibrating'){
+      proctor.calib.push(m);
+      if(proctor.calib.length>=PROCTOR.CALIBRATION_FRAMES){
+        const avg=k=>proctor.calib.reduce((sum,x)=>sum+x[k],0)/proctor.calib.length;
+        proctor.base={ yaw:avg('yaw'), pitch:avg('pitch'), gaze:avg('gaze') };
+        proctor.status='ready'; proctor.reason=''; proctor.violationSince=0; proctor.alertLogged=false;
+        if(state.mcq.phase==='setup'){ state.mcq.phase='exam'; render(); window.scrollTo(0,0); return; }
+      }
+    }else if(proctor.base && !reason){
+      const dy=m.yaw-proctor.base.yaw, dp=m.pitch-proctor.base.pitch, dg=m.gaze-proctor.base.gaze;
+      if(Math.abs(dy)>PROCTOR.YAW_LIMIT) reason='head_turned';
+      else if(dp>PROCTOR.PITCH_LIMIT) reason='head_down';
+      else if(dp<-PROCTOR.PITCH_LIMIT) reason='head_up';
+      else if(Math.abs(dg)>PROCTOR.GAZE_LIMIT) reason='eyes_away';
+      proctor.detail='yaw '+dy.toFixed(2)+' · pitch '+dp.toFixed(2)+' · gaze '+dg.toFixed(2);
+    }
+  }
+  if(proctor.status==='calibrating'){
+    proctor.reason=faces.length===1?'':reason;
+    proctorPaint();
+    return;
+  }
+  proctor.reason=reason;
+  if(reason){
+    if(!proctor.violationSince) proctor.violationSince=now;
+    proctor.risk=Math.min(100,proctor.risk+dt*25);
+    if(now-proctor.violationSince>=PROCTOR.HOLD_MS){
+      if(!proctor.alertLogged){ proctor.alertLogged=true; proctorLog(reason); }
+      if(now-proctor.lastBeep>=PROCTOR.BEEP_COOLDOWN_MS){ proctor.lastBeep=now; proctorBeep(); }
+    }
+  }else{
+    proctor.violationSince=0; proctor.alertLogged=false;
+    proctor.risk=Math.max(0,proctor.risk-dt*15);
+  }
+  proctorPaint();
+}
+async function proctorLoop(ts){
+  if(!proctor.stream || !proctor.mesh || !proctor.video) return;
+  proctor.raf=requestAnimationFrame(proctorLoop);
+  if(proctor.busy || ts-proctor.lastSent<90 || proctor.video.readyState<2) return;
+  proctor.busy=true; proctor.lastSent=ts;
+  try{ await proctor.mesh.send({ image: proctor.video }); }
+  catch(e){ /* a dropped frame must not end the exam */ }
+  proctor.busy=false;
+}
+async function proctorStart(){
+  if(proctor.starting || proctor.stream) return;
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+    proctor.status='error'; state.mcq.phase='setup'; render(); return;
+  }
+  /* Keep earlier alerts if the camera is restarted mid-exam. */
+  proctor.calib=[]; proctor.base=null; proctor.reason=''; proctor.detail='';
+  proctor.violationSince=0; proctor.alertLogged=false; proctor.lastTick=0;
+  proctor.starting=true; proctor.status='starting'; render();
+  try{
+    await proctorLoadMesh();
+    proctor.stream=await navigator.mediaDevices.getUserMedia({
+      video:{ facingMode:'user', width:{ideal:640}, height:{ideal:480} }, audio:false
+    });
+    proctor.video=document.createElement('video');
+    proctor.video.muted=true; proctor.video.playsInline=true; proctor.video.srcObject=proctor.stream;
+    await proctor.video.play();
+    proctor.stream.getVideoTracks().forEach(tr=>tr.addEventListener('ended',()=>{
+      if(state.mcq.phase==='exam' && !state.mcq.submitted){
+        proctorLog('camera_off'); proctorBeep();
+        state.mcq.phase='setup'; proctorStop(); proctor.status='error'; render();
+      }
+    }));
+    proctor.mesh=new window.FaceMesh({ locateFile:file=>PROCTOR.CDN+'/'+file });
+    proctor.mesh.setOptions({ maxNumFaces:3, refineLandmarks:true, minDetectionConfidence:0.6, minTrackingConfidence:0.6 });
+    proctor.mesh.onResults(proctorOnResults);
+    proctor.status='calibrating'; proctor.starting=false;
+    render();
+    proctor.raf=requestAnimationFrame(proctorLoop);
+  }catch(e){
+    proctorStop(); proctor.status='error'; state.mcq.phase='setup'; render();
+  }
+}
+function proctorRecalibrate(){
+  if(!proctor.stream) return;
+  proctor.calib=[]; proctor.base=null; proctor.status='calibrating';
+  proctor.reason=''; proctor.violationSince=0; proctor.alertLogged=false;
+  proctorPaint();
+}
+function proctorPanelHtml(setup){
+  return `<div id="proctorBox" class="proctor-box warn">
+    <video id="proctorVideo" class="proctor-video" autoplay muted playsinline></video>
+    <div class="proctor-info"><strong id="proctorStatus">${setup?t('proctor_calibrating'):t('proctor_normal')}</strong>
+    <span id="proctorMeta">${t('proctor_alerts')}: ${num(0)} · ${t('proctor_risk')}: ${num(0)}%</span>
+    <div class="proctor-risk"><i id="proctorRiskFill" class="low"></i></div></div>
+    ${setup?'':`<button type="button" class="btn ghost proctor-recal" data-proctor-recalibrate>${t('proctor_recalibrate')}</button>`}
+  </div>`;
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden && state.mcq.phase==='exam' && !state.mcq.submitted && proctor.stream){
+    proctor.reason='tab'; proctor.alertLogged=true; proctorLog('tab'); proctor.risk=Math.min(100,proctor.risk+20);
+  }else if(!document.hidden && proctor.reason==='tab'){
+    proctorBeep(); proctorPaint();
+  }
+});
+
 /* AI Check (pilot): question texts only — the answer keys live in
    api/check.js on the server and are never sent to the browser. */
 const AI_PHYSICS_QS = ['What is electric induction?','What is meant by electric potential?','What is meant by potential difference?','What is meant by a capacitor?','What is meant by electric intensity?','What is meant by electric field lines?','What is meant by electric field?','What is meant by measurement?','What is meant by fundamental quantity?','What is meant by the unit of measurement?'];
@@ -667,16 +885,35 @@ const V = {
       return `<section class="wrap narrow2"><div class="result"><h1>${t('mcq_result')}</h1>
       <p class="score"><strong>${num(score)}</strong> / ${num(total)}</p>
       <p>${num(pct)}% · ${num(score)} ${t('mcq_correct')} · ${num(total-score)} ${t('mcq_wrong')}${unans?` · ${num(unans)} ${t('mcq_notanswered')}`:''}</p>
-      ${m.name?`<p class="meta">${esc(m.name)}</p>`:''}</div>
+      ${m.name?`<p class="meta">${esc(m.name)}</p>`:''}
+      <div class="proctor-summary"><strong>${t('proctor_summary')}</strong>
+      ${m.proctorSummary && m.proctorSummary.alerts.length
+        ? `<p>${t('proctor_alerts')}: ${num(m.proctorSummary.alerts.length)} · ${t('proctor_risk')}: ${num(m.proctorSummary.risk)}%</p><ul>${m.proctorSummary.alerts.map(a=>`<li>${esc(a.at)} — ${esc(proctorReasonText(a.key))}</li>`).join('')}</ul>`
+        : `<p>${t('proctor_no_alerts')}</p>`}
+      <p class="meta">${t('proctor_privacy')}</p></div></div>
       <div class="qlist">${review}</div>
       <div class="actions"><button type="button" class="btn" data-mcq-retry>${t('mcq_retry')}</button>
       <button type="button" class="btn ghost" data-mcq-back>${t('mcq_back')}</button></div></section>`;
+    }
+    if(m.phase==='exam' && !proctor.stream) m.phase='setup';
+    if(m.phase==='setup'){
+      const unsupported=!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia;
+      return `<section class="wrap narrow2"><h1>${esc(set.title)}</h1>
+      <p class="sub">${esc(set.desc)} · ${total} ${t('mcq_q')} · ${total} ${t('mcq_marks')}</p>
+      <div class="proctor-setup"><h2>${t('proctor_h')}</h2><p>${t('proctor_sub')}</p>
+      <p class="meta">${t('proctor_privacy')}</p>
+      ${unsupported?`<p class="proctor-error">${t('proctor_unsupported')}</p>`:''}
+      ${proctor.status==='error'&&!unsupported?`<p class="proctor-error">${t('proctor_error')}</p>`:''}
+      ${proctor.stream?proctorPanelHtml(true):''}
+      <label class="mcq-name">${t('mcq_name')}<input type="text" id="mcqname" value="${esc(m.name)}" placeholder=""></label>
+      <div class="actions"><button type="button" class="btn" data-proctor-start${unsupported||proctor.starting?' disabled':''}>${proctor.starting?t('proctor_starting'):t('proctor_enable')}</button>
+      <button type="button" class="btn ghost" data-mcq-back>${t('mcq_back')}</button></div></div></section>`;
     }
     const answered=Object.keys(m.answers).length;
     const qs=set.questions.map((qq,i)=>`<div class="q"><p><strong>${num(i+1)}.</strong> ${esc(qq.q).replace(/\n/g,'<br>')}</p>${qq.diagram==='venn'?VENN:''}
       <div class="opts">${qq.options.map((o,j)=>`<label><input type="radio" name="mq${i}" value="${j}" data-mcq-q="${i}"${m.answers[i]===j?' checked':''}> ${esc(o)}</label>`).join('')}</div></div>`).join('');
     return `<section class="wrap narrow2"><h1>${esc(set.title)}</h1><p class="sub">${esc(set.desc)} · ${total} ${t('mcq_q')} · ${total} ${t('mcq_marks')}</p>
-    <label class="mcq-name">${t('mcq_name')}<input type="text" id="mcqname" value="${esc(m.name)}" placeholder=""></label>
+    ${proctorPanelHtml(false)}
     <p class="count" id="mcqcount">${t('mcq_answered')}: ${num(answered)} / ${num(total)}</p>
     <div class="qlist">${qs}</div>
     <div class="actions"><button type="button" class="btn" data-mcq-submit>${t('mcq_submit')}</button>
@@ -852,6 +1089,11 @@ function render(){
      sits on "–" dashes for a second after navigating. */
   tickCd();
   initSliders();
+  if(name!=='mcq' && proctor.stream){
+    if(state.mcq.phase==='exam' && !state.mcq.submitted) state.mcq.phase='setup';
+    proctorStop();
+  }
+  proctorAttach();
 }
 let lastView='';
 function onHash(){ render(); const v=(location.hash||'#home'); if(v!==lastView){ if(v==='#courses'||v==='#notice'){ const el=document.querySelector(v); if(el) el.scrollIntoView(); else window.scrollTo(0,0); } else window.scrollTo(0,0); lastView=v; } }
@@ -859,13 +1101,15 @@ function onHash(){ render(); const v=(location.hash||'#home'); if(v!==lastView){
 /* ---------- events ---------- */
 function setMenu(o){ document.body.classList.toggle('open',o); $('#burger').setAttribute('aria-expanded',o); $('#burger').setAttribute('aria-label',o?'Close menu':'Open menu'); }
 document.addEventListener('click',e=>{
-  const el=e.target.closest('[data-go],[data-chip],[data-wcat],[data-clear],[data-retry],[data-q],[data-save],[data-chapter],[data-mcq-set],[data-mcq-submit],[data-mcq-retry],[data-mcq-back],[data-aicheck-check],[data-aicheck-reset],#burger,#scrim,#menu a,#langbtn');
+  const el=e.target.closest('[data-go],[data-chip],[data-wcat],[data-clear],[data-retry],[data-q],[data-save],[data-chapter],[data-mcq-set],[data-mcq-submit],[data-mcq-retry],[data-mcq-back],[data-proctor-start],[data-proctor-recalibrate],[data-aicheck-check],[data-aicheck-reset],#burger,#scrim,#menu a,#langbtn');
   if(!el) return;
   if(el.dataset.aicheckCheck!==undefined){ runAiCheck(); return; }
   if(el.dataset.aicheckReset!==undefined){ ai.result=null; ai.status=''; return render(); }
-  if(el.dataset.mcqSet!==undefined){ state.mcq={setId:el.dataset.mcqSet,answers:{},submitted:false,name:''}; if(location.hash==='#mcq') render(); else location.hash='mcq'; return; }
-  if(el.dataset.mcqBack!==undefined){ state.mcq={setId:null,answers:{},submitted:false,name:''}; return render(); }
-  if(el.dataset.mcqRetry!==undefined){ const id=state.mcq.setId; state.mcq={setId:id,answers:{},submitted:false,name:state.mcq.name}; return render(); }
+  if(el.dataset.proctorStart!==undefined){ const nameEl=document.getElementById('mcqname'); state.mcq.name=nameEl?nameEl.value.trim():state.mcq.name; proctorStart(); return; }
+  if(el.dataset.proctorRecalibrate!==undefined){ proctorRecalibrate(); return; }
+  if(el.dataset.mcqSet!==undefined){ proctorStop(); proctorReset(); state.mcq={setId:el.dataset.mcqSet,answers:{},submitted:false,name:'',phase:'setup',proctorSummary:null}; if(location.hash==='#mcq') render(); else location.hash='mcq'; return; }
+  if(el.dataset.mcqBack!==undefined){ proctorStop(); proctorReset(); state.mcq={setId:null,answers:{},submitted:false,name:'',phase:'sets',proctorSummary:null}; return render(); }
+  if(el.dataset.mcqRetry!==undefined){ const id=state.mcq.setId; proctorStop(); proctorReset(); state.mcq={setId:id,answers:{},submitted:false,name:state.mcq.name,phase:'setup',proctorSummary:null}; return render(); }
   if(el.dataset.mcqSubmit!==undefined){
     const set=mcqSet(); if(!set) return;
     const nameEl=document.getElementById('mcqname'); state.mcq.name=nameEl?nameEl.value.trim():'';
@@ -874,7 +1118,9 @@ document.addEventListener('click',e=>{
        when the dialog was not answered, so students saw nothing.) */
     let score=0; set.questions.forEach((qq,i)=>{ if(state.mcq.answers[i]===qq.answer) score++; });
     mcqSaveLast(set.id,score,set.questions.length);
-    state.mcq.submitted=true; render(); window.scrollTo(0,0); return;
+    state.mcq.proctorSummary=proctorSummary();
+    proctorStop();
+    state.mcq.submitted=true; state.mcq.phase='result'; render(); window.scrollTo(0,0); return;
   }
   if(el.id==='burger') return setMenu(!document.body.classList.contains('open'));
   if(el.id==='langbtn'){ state.lang=state.lang==='bn'?'en':'bn'; store.set('beyond-lang',state.lang); return render(); }

@@ -320,3 +320,27 @@ button.btn{font:inherit;cursor:pointer}
 .course-c10 .course-n{background:#E67E22}
 
 .venn{display:block;width:min(280px,80%);height:auto;margin:4px auto 12px}
+
+/* ---- MCQ camera proctoring ---- */
+.proctor-setup{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.proctor-setup h2{margin-top:0}
+.proctor-error{background:#FDF0F0;border:1px solid #E53935;border-radius:10px;padding:12px;color:#8B1E1E;font-weight:600}
+.proctor-box{position:sticky;top:64px;z-index:20;display:flex;gap:12px;align-items:center;background:#0B1F3A;color:#fff;border:2px solid #2E9E5B;border-radius:14px;padding:10px;margin:14px 0;box-shadow:0 8px 24px rgba(11,31,58,.25)}
+.proctor-box.warn{border-color:#E6A817}
+.proctor-box.bad{border-color:#E53935}
+.proctor-video{width:112px;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#000;transform:scaleX(-1);flex:0 0 auto}
+.proctor-info{display:grid;gap:5px;min-width:0;flex:1}
+.proctor-info strong{font-size:.98rem;line-height:1.35}
+.proctor-info span{font-size:.82rem;opacity:.88;overflow-wrap:anywhere}
+.proctor-risk{height:8px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.proctor-risk i{display:block;height:100%;width:0;border-radius:999px;transition:width .25s ease}
+.proctor-risk i.low{background:#2E9E5B}.proctor-risk i.mid{background:#E6A817}.proctor-risk i.high{background:#E53935}
+.proctor-recal{flex:0 0 auto}
+.proctor-summary{text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:16px}
+.proctor-summary p{margin:6px 0}
+.proctor-summary ul{margin:8px 0;padding-left:20px}
+@media(max-width:560px){
+  .proctor-box{top:58px;align-items:flex-start}
+  .proctor-video{width:84px}
+  .proctor-recal{padding:8px 10px;font-size:.82rem}
+}
