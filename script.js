@@ -274,7 +274,7 @@ en:{ nav_home:'Home',nav_all:'All Files',nav_class8:'Class 8',nav_class9:'Class 
 notice_h:'BEYOND Notice',notice_empty:'New resources and exam news will appear here.',
 courses_h:'Learn by class',courses_sub:'Pick your class and start — notes, questions and practice, chapter by chapter.',
 mcq_h:'MCQ Exam',mcq_sub:'Practice with exam-style MCQs. All questions are on one page, top to bottom — answer them all, submit, and see your marks at once.',
-mcq_sets:'Choose a set',mcq_q:'questions',mcq_marks:'marks',mcq_start:'Start exam →',mcq_name:'Your name (optional)',mcq_answered:'Answered',mcq_submit:'Submit exam',mcq_result:'Your result',mcq_out_of:'out of',mcq_correct:'Correct',mcq_wrong:'Wrong',mcq_notanswered:'Not answered',mcq_your:'Your answer',mcq_right:'Correct answer',mcq_retry:'Try again',mcq_back:'← Back to all sets',mcq_last:'Last score',proctor_h:'Camera proctoring',proctor_sub:'This exam uses your front camera to flag suspicious behaviour: no face, more than one person, head turned, head up/down, eyes looking away, or switching tabs/apps.',proctor_privacy:'Privacy: the camera is checked only inside this browser on your device. No photo or video is uploaded or saved. Alerts are flags for review, not proof of cheating.',proctor_enable:'Turn on camera & start',proctor_starting:'Starting camera…',proctor_calibrating:'Look at the screen normally — calibrating…',proctor_ready:'Camera ready',proctor_normal:'Normal',proctor_warning:'Warning',proctor_alert:'Alert',proctor_alerts:'Alerts',proctor_risk:'Risk',proctor_no_face:'No face detected',proctor_multiple:'Multiple people',proctor_head_turned:'Head turned',proctor_head_down:'Head down',proctor_head_up:'Head up',proctor_eyes_away:'Eyes looking away',proctor_tab:'Tab/app switched',proctor_camera_off:'Camera turned off',proctor_error:'Camera could not start. Allow camera permission, close other apps using the camera, then try again.',proctor_unsupported:'This browser does not support camera proctoring. Use the latest Chrome on Android or a computer browser.',proctor_summary:'Proctoring summary',proctor_no_alerts:'No proctoring alerts.',proctor_recalibrate:'Recalibrate',proctor_practice:'Practice without camera',proctor_practice_note:'Practice mode: no camera, no proctoring alerts. Use camera mode for a real exam-style attempt.',proctor_practice_result:'Practice mode — camera was off, so there is no proctoring summary.',proctor_mode_camera:'Camera proctored mode',proctor_mode_practice:'Practice mode (no camera)',
+mcq_sets:'Choose a set',mcq_q:'questions',mcq_marks:'marks',mcq_start:'Start exam →',mcq_name:'Your name (optional)',mcq_answered:'Answered',mcq_submit:'Submit exam',mcq_result:'Your result',mcq_out_of:'out of',mcq_correct:'Correct',mcq_wrong:'Wrong',mcq_notanswered:'Not answered',mcq_your:'Your answer',mcq_right:'Correct answer',mcq_retry:'Try again',mcq_back:'← Back to all sets',mcq_last:'Last score',proctor_h:'Camera proctoring',proctor_sub:'This exam uses your front camera to flag suspicious behaviour: no face, more than one person, head turned, head up/down, eyes looking away, or switching tabs/apps.',proctor_privacy:'Privacy: the camera is checked only inside this browser on your device. No photo or video is uploaded or saved. Alerts are flags for review, not proof of cheating.',proctor_enable:'Turn on camera & start',proctor_starting:'Starting camera…',proctor_calibrating:'Look at the screen normally — calibrating…',proctor_ready:'Camera ready',proctor_normal:'Normal',proctor_warning:'Warning',proctor_alert:'Alert',proctor_alerts:'Alerts',proctor_risk:'Risk',proctor_no_face:'No face detected',proctor_multiple:'Multiple people',proctor_head_turned:'Head turned',proctor_head_down:'Head down',proctor_head_up:'Head up',proctor_eyes_away:'Eyes looking away',proctor_tab:'Tab/app switched',proctor_camera_off:'Camera turned off',proctor_error:'Camera could not start. Allow camera permission, close other apps using the camera, then try again.',proctor_unsupported:'This browser does not support camera proctoring. Use the latest Chrome on Android or a computer browser.',proctor_summary:'Proctoring summary',proctor_no_alerts:'No proctoring alerts.',proctor_recalibrate:'Recalibrate',proctor_practice:'Practice without camera',proctor_practice_note:'Practice mode: no camera, no proctoring alerts. Use camera mode for a real exam-style attempt.',proctor_practice_result:'Practice mode — camera was off, so there is no proctoring summary.',proctor_mode_camera:'Camera proctored mode',proctor_mode_practice:'Practice mode (no camera)',proctor_repeated:'Repeated looking away',proctor_combined:'Head and eyes away together',proctor_err_permission:'Camera permission was blocked. Click the camera/lock icon in the address bar, allow Camera for this site, then try again.',proctor_err_notfound:'No camera was found on this device. Connect a webcam, or use practice mode.',proctor_err_busy:'The camera is busy or blocked by another app. Close Zoom/Meet/Camera apps, then try again.',proctor_err_model:'The camera opened, but the face-detection model could not load. Check the internet connection and try again.',proctor_err_detail:'Details',
 routine_h:'SSC Exam Routine 2027',routine_sub:'Written exams 14 March – 15 April 2027. Every written exam starts at 10:00 AM.',routine_days:'Days to go',routine_days_end:'Days left (last exam)',routine_hours:'Hours',routine_mins:'Minutes',routine_secs:'Seconds',routine_starts:'SSC 2027 starts 14 March 2027, 10:00 AM',routine_live:'Exams are on now — last exam 15 April',routine_done:'SSC 2027 exams are over',routine_th_subject:'Subject',routine_th_code:'Code',routine_th_date:'Date & Day',routine_practical_h:'Practical exams',routine_practical:'All practical exams, including Music, must be completed by 22 April 2027 at your own exam centre. Practicals start at 10:00 AM every day.',routine_note:'Final routine approved by the Ministry of Education on 24 August 2026. The board may change the dates if needed.',
 contact_h:'Contact Us',contact_sub:'Send a message, feedback or a suggestion — your teacher will read it.',
 all_h:'All Files',all_sub:'Every resource in one place — filter by class, subject, chapter or type.',
@@ -308,7 +308,7 @@ bn:{ nav_home:'হোম',nav_all:'সব ফাইল',nav_class8:'ক্লা
 notice_h:'BEYOND নোটিশ',notice_empty:'নতুন রিসোর্স আর পরীক্ষার খবর এখানে দেখা যাবে।',
 courses_h:'ক্লাস অনুযায়ী শেখো',courses_sub:'তোমার ক্লাস বেছে নাও আর শুরু করো — নোট, প্রশ্ন আর প্র্যাকটিস, অধ্যায় অনুযায়ী।',
 mcq_h:'MCQ পরীক্ষা',mcq_sub:'পরীক্ষার মতো MCQ দিয়ে প্র্যাকটিস করো। সব প্রশ্ন এক পেজে, উপর থেকে নিচে থাকবে — সবগুলোর উত্তর দিয়ে সাবমিট করলেই মার্কস দেখতে পাবে।',
-mcq_sets:'সেট বেছে নাও',mcq_q:'টি প্রশ্ন',mcq_marks:'মার্কস',mcq_start:'পরীক্ষা শুরু করো →',mcq_name:'তোমার নাম (ঐচ্ছিক)',mcq_answered:'উত্তর দিয়েছো',mcq_submit:'পরীক্ষা জমা দাও',mcq_result:'তোমার ফলাফল',mcq_out_of:'এর মধ্যে',mcq_correct:'সঠিক',mcq_wrong:'ভুল',mcq_notanswered:'উত্তর দাওনি',mcq_your:'তোমার উত্তর',mcq_right:'সঠিক উত্তর',mcq_retry:'আবার চেষ্টা করো',mcq_back:'← সব সেটে ফিরে যাও',mcq_last:'শেষ স্কোর',proctor_h:'ক্যামেরা প্রোক্টরিং',proctor_sub:'এই পরীক্ষায় সামনের ক্যামেরা দিয়ে সন্দেহজনক আচরণ ধরা হবে: মুখ না থাকা, একাধিক মানুষ, মাথা ঘোরানো, মাথা উপরে/নিচে, চোখ অন্যদিকে, অথবা ট্যাব/অ্যাপ বদলানো।',proctor_privacy:'গোপনীয়তা: ক্যামেরা শুধু তোমার ডিভাইসের এই ব্রাউজারেই যাচাই হয়। কোনো ছবি বা ভিডিও আপলোড বা সেভ হয় না। অ্যালার্ট মানেই প্রমাণ নয়, শুধু যাচাইয়ের জন্য সতর্কবার্তা।',proctor_enable:'ক্যামেরা চালু করে শুরু করো',proctor_starting:'ক্যামেরা চালু হচ্ছে…',proctor_calibrating:'স্ক্রিনের দিকে স্বাভাবিকভাবে তাকাও — ক্যালিব্রেশন হচ্ছে…',proctor_ready:'ক্যামেরা প্রস্তুত',proctor_normal:'স্বাভাবিক',proctor_warning:'সতর্কবার্তা',proctor_alert:'অ্যালার্ট',proctor_alerts:'অ্যালার্ট',proctor_risk:'ঝুঁকি',proctor_no_face:'মুখ দেখা যাচ্ছে না',proctor_multiple:'একাধিক মানুষ',proctor_head_turned:'মাথা ঘোরানো',proctor_head_down:'মাথা নিচে',proctor_head_up:'মাথা উপরে',proctor_eyes_away:'চোখ অন্যদিকে',proctor_tab:'ট্যাব/অ্যাপ বদলানো',proctor_camera_off:'ক্যামেরা বন্ধ হয়ে গেছে',proctor_error:'ক্যামেরা চালু করা যায়নি। ক্যামেরার অনুমতি দাও, ক্যামেরা ব্যবহার করা অন্য অ্যাপ বন্ধ করো, তারপর আবার চেষ্টা করো।',proctor_unsupported:'এই ব্রাউজারে ক্যামেরা প্রোক্টরিং চলবে না। Android-এ সর্বশেষ Chrome অথবা কম্পিউটারের ব্রাউজার ব্যবহার করো।',proctor_summary:'প্রোক্টরিং সারাংশ',proctor_no_alerts:'কোনো প্রোক্টরিং অ্যালার্ট হয়নি।',proctor_recalibrate:'আবার ক্যালিব্রেট করো',proctor_practice:'ক্যামেরা ছাড়া প্র্যাকটিস করো',proctor_practice_note:'প্র্যাকটিস মোড: ক্যামেরা থাকবে না, প্রোক্টরিং অ্যালার্টও হবে না। আসল পরীক্ষার মতো দিতে ক্যামেরা মোড ব্যবহার করো।',proctor_practice_result:'প্র্যাকটিস মোড — ক্যামেরা বন্ধ ছিল, তাই প্রোক্টরিং সারাংশ নেই।',proctor_mode_camera:'ক্যামেরা প্রোক্টরিং মোড',proctor_mode_practice:'প্র্যাকটিস মোড (ক্যামেরা ছাড়া)',
+mcq_sets:'সেট বেছে নাও',mcq_q:'টি প্রশ্ন',mcq_marks:'মার্কস',mcq_start:'পরীক্ষা শুরু করো →',mcq_name:'তোমার নাম (ঐচ্ছিক)',mcq_answered:'উত্তর দিয়েছো',mcq_submit:'পরীক্ষা জমা দাও',mcq_result:'তোমার ফলাফল',mcq_out_of:'এর মধ্যে',mcq_correct:'সঠিক',mcq_wrong:'ভুল',mcq_notanswered:'উত্তর দাওনি',mcq_your:'তোমার উত্তর',mcq_right:'সঠিক উত্তর',mcq_retry:'আবার চেষ্টা করো',mcq_back:'← সব সেটে ফিরে যাও',mcq_last:'শেষ স্কোর',proctor_h:'ক্যামেরা প্রোক্টরিং',proctor_sub:'এই পরীক্ষায় সামনের ক্যামেরা দিয়ে সন্দেহজনক আচরণ ধরা হবে: মুখ না থাকা, একাধিক মানুষ, মাথা ঘোরানো, মাথা উপরে/নিচে, চোখ অন্যদিকে, অথবা ট্যাব/অ্যাপ বদলানো।',proctor_privacy:'গোপনীয়তা: ক্যামেরা শুধু তোমার ডিভাইসের এই ব্রাউজারেই যাচাই হয়। কোনো ছবি বা ভিডিও আপলোড বা সেভ হয় না। অ্যালার্ট মানেই প্রমাণ নয়, শুধু যাচাইয়ের জন্য সতর্কবার্তা।',proctor_enable:'ক্যামেরা চালু করে শুরু করো',proctor_starting:'ক্যামেরা চালু হচ্ছে…',proctor_calibrating:'স্ক্রিনের দিকে স্বাভাবিকভাবে তাকাও — ক্যালিব্রেশন হচ্ছে…',proctor_ready:'ক্যামেরা প্রস্তুত',proctor_normal:'স্বাভাবিক',proctor_warning:'সতর্কবার্তা',proctor_alert:'অ্যালার্ট',proctor_alerts:'অ্যালার্ট',proctor_risk:'ঝুঁকি',proctor_no_face:'মুখ দেখা যাচ্ছে না',proctor_multiple:'একাধিক মানুষ',proctor_head_turned:'মাথা ঘোরানো',proctor_head_down:'মাথা নিচে',proctor_head_up:'মাথা উপরে',proctor_eyes_away:'চোখ অন্যদিকে',proctor_tab:'ট্যাব/অ্যাপ বদলানো',proctor_camera_off:'ক্যামেরা বন্ধ হয়ে গেছে',proctor_error:'ক্যামেরা চালু করা যায়নি। ক্যামেরার অনুমতি দাও, ক্যামেরা ব্যবহার করা অন্য অ্যাপ বন্ধ করো, তারপর আবার চেষ্টা করো।',proctor_unsupported:'এই ব্রাউজারে ক্যামেরা প্রোক্টরিং চলবে না। Android-এ সর্বশেষ Chrome অথবা কম্পিউটারের ব্রাউজার ব্যবহার করো।',proctor_summary:'প্রোক্টরিং সারাংশ',proctor_no_alerts:'কোনো প্রোক্টরিং অ্যালার্ট হয়নি।',proctor_recalibrate:'আবার ক্যালিব্রেট করো',proctor_practice:'ক্যামেরা ছাড়া প্র্যাকটিস করো',proctor_practice_note:'প্র্যাকটিস মোড: ক্যামেরা থাকবে না, প্রোক্টরিং অ্যালার্টও হবে না। আসল পরীক্ষার মতো দিতে ক্যামেরা মোড ব্যবহার করো।',proctor_practice_result:'প্র্যাকটিস মোড — ক্যামেরা বন্ধ ছিল, তাই প্রোক্টরিং সারাংশ নেই।',proctor_mode_camera:'ক্যামেরা প্রোক্টরিং মোড',proctor_mode_practice:'প্র্যাকটিস মোড (ক্যামেরা ছাড়া)',proctor_repeated:'বারবার অন্যদিকে তাকানো',proctor_combined:'মাথা ও চোখ একসাথে অন্যদিকে',proctor_err_permission:'ক্যামেরার অনুমতি বন্ধ আছে। Address bar-এর camera/lock icon-এ ক্লিক করে এই site-এর জন্য Camera Allow করো, তারপর আবার চেষ্টা করো।',proctor_err_notfound:'এই ডিভাইসে কোনো ক্যামেরা পাওয়া যায়নি। Webcam লাগাও, অথবা প্র্যাকটিস মোড ব্যবহার করো।',proctor_err_busy:'ক্যামেরা অন্য অ্যাপ ব্যবহার করছে বা আটকে আছে। Zoom/Meet/Camera অ্যাপ বন্ধ করে আবার চেষ্টা করো।',proctor_err_model:'ক্যামেরা খুলেছে, কিন্তু face-detection model লোড হয়নি। Internet connection চেক করে আবার চেষ্টা করো।',proctor_err_detail:'বিস্তারিত',
 routine_h:'এসএসসি পরীক্ষার রুটিন ২০২৭',routine_sub:'লিখিত পরীক্ষা ১৪ মার্চ – ১৫ এপ্রিল ২০২৭। সব লিখিত পরীক্ষা সকাল ১০:০০টায় শুরু।',routine_days:'দিন বাকি',routine_days_end:'শেষ পরীক্ষার দিন বাকি',routine_hours:'ঘণ্টা',routine_mins:'মিনিট',routine_secs:'সেকেন্ড',routine_starts:'এসএসসি ২০২৭ শুরু ১৪ মার্চ ২০২৭, সকাল ১০:০০টা',routine_live:'পরীক্ষা চলছে — শেষ পরীক্ষা ১৫ এপ্রিল',routine_done:'এসএসসি ২০২৭ পরীক্ষা শেষ',routine_th_subject:'বিষয়',routine_th_code:'কোড',routine_th_date:'তারিখ ও দিন',routine_practical_h:'ব্যবহারিক পরীক্ষা',routine_practical:'সঙ্গীতসহ সকল বিষয়ের ব্যবহারিক পরীক্ষা ২২ এপ্রিল ২০২৭-এর মধ্যে নিজ কেন্দ্রে শেষ করতে হবে। ব্যবহারিক পরীক্ষা প্রতিদিন সকাল ১০:০০টায় শুরু।',routine_note:'২৪ আগস্ট ২০২৬ শিক্ষা মন্ত্রণালয়ের অনুমোদিত চূড়ান্ত রুটিন। প্রয়োজনে বোর্ড তারিখ পরিবর্তন করতে পারে।',
 contact_h:'যোগাযোগ',contact_sub:'মেসেজ, মতামত বা পরামর্শ পাঠাও — তোমার শিক্ষক পড়বেন।',
 all_h:'সব ফাইল',all_sub:'সব রিসোর্স এক জায়গায় — ক্লাস, বিষয়, অধ্যায় বা ধরন দিয়ে ফিল্টার করো।',
@@ -362,25 +362,34 @@ const mcqSaveLast = (id,score,total) => { try{ const v=JSON.parse(store.get('bey
    the student's device. A violation must last 1.5 seconds before an
    alert is logged, so a quick glance does not count. */
 const PROCTOR = {
-  HOLD_MS: 1500,
-  BEEP_COOLDOWN_MS: 2000,
-  CALIBRATION_FRAMES: 30,
-  YAW_LIMIT: 0.13,
-  PITCH_LIMIT: 0.12,
-  GAZE_LIMIT: 0.16,
+  /* Precise, forgiving detection: a brief head turn (asking for paper,
+     picking up a fallen pad, stretching) is only a soft warning. An
+     alert needs a long hold, an extreme pose, head+eyes together, or
+     the same glance repeated many times in a minute. */
+  HOLD_MS: { no_face:3000, multiple:2500, head_turned:4500, head_down:6000,
+             head_up:4500, eyes_away:4000, combined:2500, repeated:0 },
+  EXTREME_HOLD_MS: 1800,
+  BEEP_COOLDOWN_MS: 2500,
+  CALIBRATION_FRAMES: 45,
+  YAW_LIMIT: 0.15, YAW_EXTREME: 0.24,
+  PITCH_LIMIT: 0.14, PITCH_EXTREME: 0.23,
+  GAZE_LIMIT: 0.18, GAZE_EXTREME: 0.28,
+  REPEAT_COUNT: 5, REPEAT_WINDOW_MS: 60000,
   CDN: 'https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh@0.4.1633559619'
 };
 const proctor = {
   stream:null, video:null, mesh:null, raf:0, busy:false, lastSent:0,
   status:'idle', reason:'', detail:'', calib:[], base:null,
   violationSince:0, alertLogged:false, lastBeep:0, alerts:[], risk:0,
-  lastTick:0, audio:null, starting:false
+  lastTick:0, audio:null, starting:false, smooth:null, glances:[],
+  episodeReason:'', errorKey:'', errorDetail:'', sendFails:0
 };
 function proctorReset(){
   proctor.status='idle'; proctor.reason=''; proctor.detail='';
   proctor.calib=[]; proctor.base=null; proctor.violationSince=0;
   proctor.alertLogged=false; proctor.lastBeep=0; proctor.alerts=[];
-  proctor.risk=0; proctor.lastTick=0;
+  proctor.risk=0; proctor.lastTick=0; proctor.smooth=null; proctor.glances=[];
+  proctor.episodeReason=''; proctor.errorKey=''; proctor.errorDetail=''; proctor.sendFails=0;
 }
 function proctorStop(){
   if(proctor.raf) cancelAnimationFrame(proctor.raf);
@@ -440,7 +449,7 @@ function proctorPaint(){
   const riskEl=document.getElementById('proctorRiskFill');
   let label=t('proctor_normal'), cls='ok';
   if(proctor.status==='starting'){ label=t('proctor_starting'); cls='warn'; }
-  else if(proctor.status==='calibrating'){ label=t('proctor_calibrating'); cls='warn'; }
+  else if(proctor.status==='calibrating'){ label=t('proctor_calibrating')+' '+num(Math.min(proctor.calib.length,PROCTOR.CALIBRATION_FRAMES))+'/'+num(PROCTOR.CALIBRATION_FRAMES); cls='warn'; }
   else if(proctor.status==='error'){ label=t('proctor_error'); cls='bad'; }
   else if(proctor.reason && proctor.alertLogged){ label=t('proctor_alert')+': '+proctorReasonText(proctor.reason); cls='bad'; }
   else if(proctor.reason){ label=t('proctor_warning')+': '+proctorReasonText(proctor.reason); cls='warn'; }
@@ -466,45 +475,77 @@ function proctorOnResults(res){
   const now=performance.now();
   const dt=proctor.lastTick ? Math.min(0.5,(now-proctor.lastTick)/1000) : 0;
   proctor.lastTick=now;
-  let reason='';
+  let reason='', level=0; /* 1 = soft warning only, 2 = alert-worthy */
   proctor.detail='';
-  if(faces.length===0) reason='no_face';
-  else if(faces.length>1) reason='multiple';
+  if(faces.length===0){ reason='no_face'; level=2; }
+  else if(faces.length>1){ reason='multiple'; level=2; }
   if(faces.length===1){
-    const m=proctorMetrics(faces[0]);
+    const raw=proctorMetrics(faces[0]);
+    /* Smooth the pose so one noisy frame cannot trigger anything. */
+    if(!proctor.smooth) proctor.smooth={...raw};
+    else for(const k of ['yaw','pitch','gaze']) proctor.smooth[k]+= (raw[k]-proctor.smooth[k])*0.35;
+    const m=proctor.smooth;
     if(proctor.status==='calibrating'){
-      proctor.calib.push(m);
+      proctor.calib.push({...raw});
       if(proctor.calib.length>=PROCTOR.CALIBRATION_FRAMES){
-        const avg=k=>proctor.calib.reduce((sum,x)=>sum+x[k],0)/proctor.calib.length;
-        proctor.base={ yaw:avg('yaw'), pitch:avg('pitch'), gaze:avg('gaze') };
+        const med=k=>{ const a=proctor.calib.map(x=>x[k]).sort((x,y)=>x-y); return a[Math.floor(a.length/2)]; };
+        proctor.base={ yaw:med('yaw'), pitch:med('pitch'), gaze:med('gaze') };
+        proctor.smooth={...proctor.base};
         proctor.status='ready'; proctor.reason=''; proctor.violationSince=0; proctor.alertLogged=false;
         if(state.mcq.phase==='setup'){ state.mcq.phase='exam'; render(); window.scrollTo(0,0); return; }
       }
-    }else if(proctor.base && !reason){
+    }else if(proctor.base){
       const dy=m.yaw-proctor.base.yaw, dp=m.pitch-proctor.base.pitch, dg=m.gaze-proctor.base.gaze;
-      if(Math.abs(dy)>PROCTOR.YAW_LIMIT) reason='head_turned';
-      else if(dp>PROCTOR.PITCH_LIMIT) reason='head_down';
-      else if(dp<-PROCTOR.PITCH_LIMIT) reason='head_up';
-      else if(Math.abs(dg)>PROCTOR.GAZE_LIMIT) reason='eyes_away';
+      const ay=Math.abs(dy), ap=Math.abs(dp), ag=Math.abs(dg);
+      const headOff=ay>PROCTOR.YAW_LIMIT, eyesOff=ag>PROCTOR.GAZE_LIMIT;
+      if(headOff && eyesOff && Math.sign(dy)===Math.sign(dg)){
+        /* Head AND eyes turned the same way: much stronger signal than
+           either alone, so it needs a shorter hold. */
+        reason='combined'; level=(ay>PROCTOR.YAW_EXTREME||ag>PROCTOR.GAZE_EXTREME)?3:2;
+      }else if(headOff){ reason='head_turned'; level=ay>PROCTOR.YAW_EXTREME?3:1; }
+      else if(dp>PROCTOR.PITCH_LIMIT){ reason='head_down'; level=dp>PROCTOR.PITCH_EXTREME?2:1; }
+      else if(dp<-PROCTOR.PITCH_LIMIT){ reason='head_up'; level=-dp>PROCTOR.PITCH_EXTREME?2:1; }
+      else if(eyesOff){ reason='eyes_away'; level=ag>PROCTOR.GAZE_EXTREME?2:1; }
       proctor.detail='yaw '+dy.toFixed(2)+' · pitch '+dp.toFixed(2)+' · gaze '+dg.toFixed(2);
     }
+  }else{
+    proctor.smooth=null;
   }
   if(proctor.status==='calibrating'){
     proctor.reason=faces.length===1?'':reason;
     proctorPaint();
     return;
   }
+  /* Episode tracking: count finished glances for the repeated pattern. */
+  if(reason && reason!==proctor.episodeReason){
+    proctor.episodeReason=reason; proctor.violationSince=now; proctor.alertLogged=false;
+  }
+  if(!reason && proctor.episodeReason){
+    const held=now-proctor.violationSince;
+    if(held>=700 && held< (PROCTOR.HOLD_MS[proctor.episodeReason]||4000)){
+      proctor.glances.push(now);
+      proctor.glances=proctor.glances.filter(ts=>now-ts<=PROCTOR.REPEAT_WINDOW_MS);
+      if(proctor.glances.length>=PROCTOR.REPEAT_COUNT){
+        proctorLog('repeated'); proctorBeep();
+        proctor.risk=Math.min(100,proctor.risk+15);
+        proctor.glances=[];
+      }
+    }
+    proctor.episodeReason=''; proctor.violationSince=0; proctor.alertLogged=false;
+  }
   proctor.reason=reason;
   if(reason){
-    if(!proctor.violationSince) proctor.violationSince=now;
-    proctor.risk=Math.min(100,proctor.risk+dt*25);
-    if(now-proctor.violationSince>=PROCTOR.HOLD_MS){
+    const hold = level>=3 ? PROCTOR.EXTREME_HOLD_MS
+               : level===2 ? (PROCTOR.HOLD_MS[reason]||3000)
+               : (PROCTOR.HOLD_MS[reason]||4500);
+    /* Mild poses raise risk very slowly; strong ones faster. */
+    proctor.risk=Math.min(100,proctor.risk+dt*(level>=3?18:level===2?10:3));
+    if(now-proctor.violationSince>=hold){
       if(!proctor.alertLogged){ proctor.alertLogged=true; proctorLog(reason); }
       if(now-proctor.lastBeep>=PROCTOR.BEEP_COOLDOWN_MS){ proctor.lastBeep=now; proctorBeep(); }
     }
   }else{
-    proctor.violationSince=0; proctor.alertLogged=false;
-    proctor.risk=Math.max(0,proctor.risk-dt*15);
+    proctor.risk=Math.max(0,proctor.risk-dt*12);
   }
   proctorPaint();
 }
@@ -513,31 +554,58 @@ async function proctorLoop(ts){
   proctor.raf=requestAnimationFrame(proctorLoop);
   if(proctor.busy || ts-proctor.lastSent<90 || proctor.video.readyState<2) return;
   proctor.busy=true; proctor.lastSent=ts;
-  try{ await proctor.mesh.send({ image: proctor.video }); }
-  catch(e){ /* a dropped frame must not end the exam */ }
+  try{ await proctor.mesh.send({ image: proctor.video }); proctor.sendFails=0; }
+  catch(e){
+    proctor.sendFails++;
+    if(proctor.sendFails>=30 && state.mcq.phase!=='result'){
+      proctorStop(); proctor.status='error'; proctor.errorKey='proctor_err_model';
+      proctor.errorDetail=String(e&&e.message||e); state.mcq.phase='setup'; render(); return;
+    }
+  }
   proctor.busy=false;
+}
+async function proctorGetCamera(){
+  const tries=[
+    { video:{ facingMode:{ideal:'user'}, width:{ideal:640}, height:{ideal:480} }, audio:false },
+    { video:true, audio:false }
+  ];
+  let lastErr=null;
+  for(const c of tries){
+    try{ return await navigator.mediaDevices.getUserMedia(c); }
+    catch(e){ lastErr=e; if(e && (e.name==='NotAllowedError'||e.name==='SecurityError')) break; }
+  }
+  throw lastErr || new Error('Camera unavailable');
+}
+function proctorErrorKey(e, stage){
+  if(stage==='model') return 'proctor_err_model';
+  const n=e&&e.name;
+  if(n==='NotAllowedError'||n==='SecurityError') return 'proctor_err_permission';
+  if(n==='NotFoundError'||n==='OverconstrainedError') return 'proctor_err_notfound';
+  if(n==='NotReadableError'||n==='AbortError') return 'proctor_err_busy';
+  return 'proctor_error';
 }
 async function proctorStart(){
   if(proctor.starting || proctor.stream) return;
   if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
-    proctor.status='error'; state.mcq.phase='setup'; render(); return;
+    proctor.status='error'; proctor.errorKey='proctor_unsupported'; state.mcq.phase='setup'; render(); return;
   }
   /* Keep earlier alerts if the camera is restarted mid-exam. */
   proctor.calib=[]; proctor.base=null; proctor.reason=''; proctor.detail='';
   proctor.violationSince=0; proctor.alertLogged=false; proctor.lastTick=0;
+  proctor.smooth=null; proctor.episodeReason=''; proctor.errorKey=''; proctor.errorDetail=''; proctor.sendFails=0;
   proctor.starting=true; proctor.status='starting'; render();
+  let stage='camera';
   try{
+    proctor.stream=await proctorGetCamera();
+    stage='model';
     await proctorLoadMesh();
-    proctor.stream=await navigator.mediaDevices.getUserMedia({
-      video:{ facingMode:'user', width:{ideal:640}, height:{ideal:480} }, audio:false
-    });
     proctor.video=document.createElement('video');
     proctor.video.muted=true; proctor.video.playsInline=true; proctor.video.srcObject=proctor.stream;
     await proctor.video.play();
     proctor.stream.getVideoTracks().forEach(tr=>tr.addEventListener('ended',()=>{
       if(state.mcq.phase==='exam' && !state.mcq.submitted){
         proctorLog('camera_off'); proctorBeep();
-        state.mcq.phase='setup'; proctorStop(); proctor.status='error'; render();
+        state.mcq.phase='setup'; proctorStop(); proctor.status='error'; proctor.errorKey='proctor_error'; render();
       }
     }));
     proctor.mesh=new window.FaceMesh({ locateFile:file=>PROCTOR.CDN+'/'+file });
@@ -547,13 +615,17 @@ async function proctorStart(){
     render();
     proctor.raf=requestAnimationFrame(proctorLoop);
   }catch(e){
-    proctorStop(); proctor.status='error'; state.mcq.phase='setup'; render();
+    const key=proctorErrorKey(e,stage);
+    proctorStop(); proctor.status='error'; proctor.errorKey=key;
+    proctor.errorDetail=(e&&e.name?e.name+': ':'')+String(e&&e.message||e||'');
+    state.mcq.phase='setup'; render();
   }
 }
 function proctorRecalibrate(){
   if(!proctor.stream) return;
   proctor.calib=[]; proctor.base=null; proctor.status='calibrating';
   proctor.reason=''; proctor.violationSince=0; proctor.alertLogged=false;
+  proctor.smooth=null; proctor.episodeReason='';
   proctorPaint();
 }
 function proctorPanelHtml(setup){
@@ -903,7 +975,7 @@ const V = {
       <div class="proctor-setup"><h2>${t('proctor_h')}</h2><p>${t('proctor_sub')}</p>
       <p class="meta">${t('proctor_privacy')}</p>
       ${unsupported?`<p class="proctor-error">${t('proctor_unsupported')}</p>`:''}
-      ${proctor.status==='error'&&!unsupported?`<p class="proctor-error">${t('proctor_error')}</p>`:''}
+      ${proctor.status==='error'&&!unsupported?`<p class="proctor-error">${t(proctor.errorKey||'proctor_error')}${proctor.errorDetail?`<br><small>${t('proctor_err_detail')}: ${esc(proctor.errorDetail)}</small>`:''}</p>`:''}
       ${proctor.stream?proctorPanelHtml(true):''}
       <label class="mcq-name">${t('mcq_name')}<input type="text" id="mcqname" value="${esc(m.name)}" placeholder=""></label>
       <p class="meta">${t('proctor_practice_note')}</p>
